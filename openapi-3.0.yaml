@@ -5305,6 +5305,10 @@ components:
         is_weapon:
           type: boolean
           nullable: true
+        enhanceable:
+          type: boolean
+          nullable: true
+          description: "Whether smithmagic can modify the item, from the game's own item flag (ItemFlags.Enhanceable). Only present when requested with fields[item]=enhanceable."
         pods:
           type: integer
           nullable: true
@@ -5673,6 +5677,9 @@ components:
           $ref: "#/components/schemas/TranslatedId"
         is_weapon:
           type: boolean
+        enhanceable:
+          type: boolean
+          description: "Whether smithmagic can modify the item, from the game's own item flag (ItemFlags.Enhanceable)."
         level:
           type: integer
         pods:
@@ -5718,6 +5725,9 @@ components:
         is_weapon:
           type: boolean
           description: always true when the item is a weapon. Many fields are now available. Always check for this flag first when getting single equipment items.
+        enhanceable:
+          type: boolean
+          description: "Whether smithmagic can modify the item, from the game's own item flag (ItemFlags.Enhanceable)."
         level:
           type: integer
         pods:
